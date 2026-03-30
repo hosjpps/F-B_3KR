@@ -1,0 +1,30 @@
+<div class="home-content">
+  <div class="page-header">
+    <h1>Мои заметки</h1>
+    <p>Записывайте мысли, идеи и задачи. Работает даже без интернета.</p>
+  </div>
+
+  <div class="note-form-card">
+    <form id="note-form">
+      <div class="form-row">
+        <div class="note-input-wrapper">
+          <input class="note-input" type="text" id="note-input"
+                 placeholder="Что нужно запомнить?" required autocomplete="off">
+        </div>
+        <button class="submit-btn" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+          </svg>
+          Добавить
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <div class="notes-section-header">
+    <h2>Все записи</h2>
+    <span class="note-count" id="note-count">0</span>
+  </div>
+
+  <ul class="notes-list" id="notes-list"></ul>
+</div>
